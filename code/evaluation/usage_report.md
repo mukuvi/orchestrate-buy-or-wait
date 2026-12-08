@@ -1,10 +1,10 @@
 # Usage Report
 
-Run: 2026-12-08 22:06:55
+Run: 2026-12-08 22:23:59
 Requests processed: 250
 Images read with OCR: 16
-Wall clock runtime: 183.3 seconds
-Requests per second: 1.36
+Wall clock runtime: 96.8 seconds
+Requests per second: 2.58
 
 ## Model usage
 
