@@ -186,7 +186,7 @@ The plan must complete the request by `desired_completion_date` and keep the use
 
 ### Choosing Between Safe Plans
 
-An immediate payment method—`full_payment`, `partial_payment`, or `installments`—is eligible only when it appears in the user's `payment_methods_user_will_consider`. `wait` is eligible when full payment becomes safe later and the user accepts `full_payment`. `not_recommended` is the fallback when no safe eligible payment is available. When more than one eligible plan is safe, rank the plans in this order:
+An immediate payment method (`full_payment`, `partial_payment`, or `installments`) is eligible only when it appears in the user's `payment_methods_user_will_consider`. `wait` is eligible when full payment becomes safe later and the user accepts `full_payment`. `not_recommended` is the fallback when no safe eligible payment is available. When more than one eligible plan is safe, rank the plans in this order:
 
 1. Complete the full request by `desired_completion_date`.
 2. Require no spending changes.
