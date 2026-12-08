@@ -7,3 +7,4 @@ output.csv
 *.zip
 .eval_cache/
 code/evaluation/metrics.json
+log.txt
