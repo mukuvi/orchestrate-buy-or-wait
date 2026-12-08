@@ -36,6 +36,13 @@ def plain_amount(value):
     return f"{rounded:.2f}"
 
 
+def csv_amount(value):
+    rounded = round(value + 1e-9, 2)
+    if abs(rounded - round(rounded)) < 1e-9:
+        return str(int(round(rounded)))
+    return f"{rounded:.2f}".rstrip("0").rstrip(".")
+
+
 def human_date(value):
     return f"{value.day} {MONTH_NAMES[value.month - 1]} {value.year}"
 

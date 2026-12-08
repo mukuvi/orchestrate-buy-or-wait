@@ -139,8 +139,6 @@ class Forecast:
             if event.category == "salary":
                 continue
             when = event.cash_date
-            if when < self.start and not os.environ.get("FORECAST_SAME_DAY"):
-                continue
             if when < self.start:
                 continue
             amount = self.amount_of(event)
@@ -190,7 +188,7 @@ class Forecast:
                 description=latest.description,
             )
             if direction == "debit":
-                mode_name = os.environ.get("FORECAST_ESTIMATOR", "max6")
+                mode_name = os.environ.get("FORECAST_ESTIMATOR", "median_all")
                 window = amounts[-6:] if len(amounts) >= 6 else amounts
                 if mode_name == "max6":
                     estimate = max(window)
@@ -228,8 +226,6 @@ class Forecast:
                 when = step_date(when, stream.gap)
             if when > self.end:
                 break
-            if when < self.start and not os.environ.get("FORECAST_SAME_DAY"):
-                continue
             if when < self.start:
                 continue
             if any(

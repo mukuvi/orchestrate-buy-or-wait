@@ -92,7 +92,7 @@ def decide(dataset, request, amounts=None):
         change_text = "|".join(parts)
     return {
         "request_id": request.request_id,
-        "amount_safe_to_pay": planner.plain_amount(safe),
+        "amount_safe_to_pay": planner.csv_amount(safe),
         "affordability_status": decision.status if decision else "not_affordable",
         "recommended_payment_method": decision.method if decision else "not_recommended",
         "payment_plan": planner.plan_text(payments),
