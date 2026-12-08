@@ -1,6 +1,5 @@
 from __future__ import annotations
 
-import math
 from dataclasses import dataclass, field
 from datetime import date, timedelta
 
@@ -293,12 +292,6 @@ def explain(decision, request, profile, forecast):
         return (
             f"Pay {amount} in full on {human_date(decision.payments[0][0])}. Paying "
             f"earlier would take the balance below {floor}."
-        )
-    room = money(decision.safe, currency) if hasattr(decision, "safe") else None
-    if room:
-        return (
-            f"The full {amount} is not safe within the forecast window. At most "
-            f"{room} can be paid today while keeping {floor} available."
         )
     return (
         f"The full {amount} is not safe within the forecast window. Keeping {floor} "

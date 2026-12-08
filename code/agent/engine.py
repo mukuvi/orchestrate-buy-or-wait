@@ -1,6 +1,5 @@
 from __future__ import annotations
 
-from datetime import date
 from pathlib import Path
 
 from . import planner
@@ -64,7 +63,12 @@ def decide(dataset, request, amounts=None):
     decision = planner.choose(candidates)
     explanation = planner.explain(decision, request, profile, forecast) if decision else None
     if decision is None:
-        if safe >= 0.01:
+        if safe >= requested - 1e-9:
+            explanation = (
+                f"The full {planner.money(requested, profile.home_currency)} is safe today, but "
+                f"none of the payment methods this user accepts can be used for it."
+            )
+        elif safe >= 0.01:
             explanation = (
                 f"The full {planner.money(requested, profile.home_currency)} is not safe within "
                 f"the forecast window. At most {planner.money(safe, profile.home_currency)} can be "

@@ -254,29 +254,33 @@ class Forecast:
             if event.category == "salary" and event.status == "scheduled" and event.cash_date >= self.start
         ]
         scheduled.sort(key=lambda event: event.cash_date)
-        amount = self.adjustments.salary_amount
-        if amount is None and scheduled:
+        amount = None
+        if scheduled:
             amount = self.amount_of(scheduled[0])
         history_amounts = [self.amount_of(event) for event in settled]
         history_amounts = [value for value in history_amounts if value]
         if amount is None and history_amounts:
             amount = stable_amount(history_amounts)
+        if self.adjustments.salary_amount:
+            amount = self.adjustments.salary_amount
         if not amount:
             return
-        gap = 30
         dates = [event.cash_date for event in settled]
-        if len(dates) >= 3:
-            gap = detect_gap(dates) or 30
         day = modal_day(dates) if dates else 15
+        same_day = [value for value in dates if value.day == day]
+        gap = 30
+        if len(same_day) >= 3:
+            gap = detect_gap(same_day) or 30
+        elif len(dates) >= 3:
+            gap = detect_gap(dates) or 30
+            day = 0
         anchor = self.adjustments.salary_start
         if anchor is None and scheduled:
             anchor = scheduled[0].cash_date
         if anchor is None:
-            anchor = next_on_day(self.start, day)
+            anchor = next_on_day(self.start, day) if day else next_on_day(self.start, 15)
         if self.adjustments.salary_shift:
             anchor = self.adjustments.salary_shift
-        if self.adjustments.exclude_commission and history_amounts:
-            amount = stable_amount(history_amounts)
         while anchor <= self.start:
             anchor = step_date(anchor, gap)
         when = anchor
@@ -285,8 +289,8 @@ class Forecast:
             guard += 1
             if when >= self.start:
                 self.flows[when] = self.flows.get(when, 0.0) + amount
-            if 28 <= gap <= 31:
-                when = next_on_day(when, modal_day(dates) if dates else when.day)
+            if 28 <= gap <= 31 and day:
+                when = next_on_day(when, day)
             else:
                 when = step_date(when, gap)
 
