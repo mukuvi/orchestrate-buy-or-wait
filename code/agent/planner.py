@@ -210,8 +210,9 @@ def build_candidates(forecast, request, profile, options, requested, safe, earli
             if not allowed_months(option, profile.max_installment_months):
                 continue
             schedule = option.schedule()
+            first = min(when for when, _ in schedule)
             last = max(when for when, _ in schedule)
-            if last > deadline or last > horizon_end:
+            if first < forecast.start or last > deadline or last > horizon_end:
                 continue
             if not forecast.plan_safe(schedule):
                 continue
