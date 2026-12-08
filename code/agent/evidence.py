@@ -121,13 +121,14 @@ def interpret(messages):
             adjustments.salary_amount = amounts[0]
             if dates:
                 adjustments.salary_start = dates[0]
-        elif intent == "salary_confirmed" and amounts and dates:
-            adjustments.one_time_income.append((dates[0], amounts[0]))
+        elif intent == "salary_confirmed" and dates:
+            adjustments.salary_shift = dates[0]
         elif intent == "salary_date_change" and dates:
             adjustments.salary_shift = dates[0]
-        elif intent == "arrears" and amounts:
+        elif intent == "arrears" and len(amounts) >= 2:
+            adjustments.salary_amount = amounts[0]
             when = dates[0] if dates else None
-            adjustments.one_time_income.append((when, amounts[0]))
+            adjustments.one_time_income.append((when, amounts[1]))
         elif intent == "invoice_approved" and amounts and dates:
             adjustments.one_time_income.append((dates[0], amounts[0]))
         elif intent == "rent_increase":

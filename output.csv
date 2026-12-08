@@ -1,7 +1,7 @@
 request_id,amount_safe_to_pay,affordability_status,recommended_payment_method,payment_plan,earliest_date_for_full_payment,spending_changes_needed,decision_explanation
 request_26,15656000,affordable_now,full_payment,2025-08-03:15656000,2025-08-03,none,"Pay IDR 15,656,000 today. The projected balance stays above IDR 24,768,300 for the next 90 days."
 request_27,6670,affordable_now,full_payment,2026-07-05:6670,2026-07-05,none,"Pay ZAR 6,670 today. The projected balance stays above ZAR 20,500 for the next 90 days."
-request_28,291.36,affordable_later,wait,2024-08-15:1302.40,2024-08-15,none,"Pay EUR 1,302.40 in full on 15 August 2024. Paying earlier would take the balance below EUR 1,100."
+request_28,291.36,affordable_later,wait,2024-07-15:1302.40,2024-07-15,none,"Pay EUR 1,302.40 in full on 15 July 2024. Paying earlier would take the balance below EUR 1,100."
 request_29,1331.9,not_affordable,not_recommended,none,,none,"The full ZAR 51,524 is not safe within the forecast window. At most ZAR 1,331.90 can be paid today while keeping ZAR 28,300 available."
 request_30,775.2,affordable_with_plan,installments,2026-04-06:268.74|2026-05-06:268.74|2026-06-05:268.74,2026-04-06,none,"Use 3 installments of USD 268.74, starting 6 April 2026. The projected balance stays above USD 900."
 request_31,2732930.06,affordable_later,wait,2024-11-15:18164000,2024-11-15,none,"Pay IDR 18,164,000 in full on 15 November 2024. Paying earlier would take the balance below IDR 16,588,900."
@@ -10,7 +10,7 @@ request_33,31397.36,not_affordable,not_recommended,none,,none,"The full INR 118,
 request_34,129400,affordable_now,full_payment,2024-12-04:129400,2024-12-04,none,"Pay INR 129,400 today. The projected balance stays above INR 138,500 for the next 90 days."
 request_35,22828.79,affordable_later,wait,2026-01-15:212000,2026-01-15,none,"Pay INR 212,000 in full on 15 January 2026. Paying earlier would take the balance below INR 106,400."
 request_36,581.34,affordable_later,wait,2026-09-15:3954,2026-09-15,none,"Pay USD 3,954 in full on 15 September 2026. Paying earlier would take the balance below USD 2,400."
-request_37,4417999.26,not_affordable,not_recommended,none,,none,"The full IDR 14,649,000 is not safe within the forecast window. At most IDR 4,417,999.26 can be paid today while keeping IDR 17,056,200 available."
+request_37,4417999.26,affordable_later,wait,2024-05-15:14649000,2024-05-15,none,"Pay IDR 14,649,000 in full on 15 May 2024. Paying earlier would take the balance below IDR 17,056,200."
 request_38,171.81,affordable_later,wait,2025-10-15:971.30,2025-10-15,none,Pay EUR 971.30 in full on 15 October 2025. Paying earlier would take the balance below EUR 400.
 request_39,56993.98,affordable_later,wait,2026-06-15:208600,2026-06-15,none,"Pay INR 208,600 in full on 15 June 2026. Paying earlier would take the balance below INR 213,400."
 request_40,357.17,not_affordable,not_recommended,none,,none,"The full EUR 1,290.30 is not safe within the forecast window. At most EUR 357.17 can be paid today while keeping EUR 1,500 available."
@@ -55,7 +55,7 @@ request_78,43691.11,affordable_later,wait,2025-10-15:50200,2025-10-15,none,"Pay 
 request_79,312.95,not_affordable,not_recommended,none,,none,"The full EUR 2,151.60 is not safe within the forecast window. At most EUR 312.95 can be paid today while keeping EUR 1,000 available."
 request_80,110465.79,not_affordable,not_recommended,none,,none,"The full INR 217,500 is not safe within the forecast window. At most INR 110,465.79 can be paid today while keeping INR 121,300 available."
 request_81,2076,affordable_now,full_payment,2026-07-03:2076,2026-07-03,none,"Pay USD 2,076 today. The projected balance stays above USD 1,600 for the next 90 days."
-request_82,391.55,affordable_later,wait,2025-02-15:1405.20,2025-02-15,none,"Pay USD 1,405.20 in full on 15 February 2025. Paying earlier would take the balance below USD 1,100."
+request_82,391.55,affordable_later,wait,2024-12-15:1405.20,2024-12-15,none,"Pay USD 1,405.20 in full on 15 December 2024. Paying earlier would take the balance below USD 1,100."
 request_83,12204.27,not_affordable,not_recommended,none,,none,"The full INR 156,200 is not safe within the forecast window. At most INR 12,204.27 can be paid today while keeping INR 37,800 available."
 request_84,26391.3,affordable_later,wait,2026-06-15:95400,2026-06-15,none,"Pay INR 95,400 in full on 15 June 2026. Paying earlier would take the balance below INR 91,300."
 request_85,367767.97,not_affordable,not_recommended,none,,none,"The full IDR 19,304,000 is not safe within the forecast window. At most IDR 367,767.97 can be paid today while keeping IDR 6,396,300 available."
@@ -91,7 +91,7 @@ request_114,55013.54,affordable_later,wait,2026-01-15:65300,2026-01-15,none,"Pay
 request_115,14848.08,affordable_later,wait,2024-11-15:80500,2024-11-15,none,"Pay INR 80,500 in full on 15 November 2024. Paying earlier would take the balance below INR 38,800."
 request_116,9538.6,not_affordable,not_recommended,none,,none,"The full INR 241,200 is not safe within the forecast window. At most INR 9,538.60 can be paid today while keeping INR 80,300 available."
 request_117,857.36,affordable_with_plan,full_payment,2026-07-05:880,2026-07-15,stop:event_10833|reduce_to:event_10878:20.50,"Pay EUR 880 today after you stop streaming and reduce dining. This keeps the balance above EUR 1,000 through the forecast."
-request_118,649.91,not_affordable,not_recommended,none,2025-02-15,none,The full EUR 738.10 is not safe within the forecast window. At most EUR 649.91 can be paid today while keeping EUR 600 available.
+request_118,649.91,affordable_with_plan,installments,2024-12-07:255.87|2025-01-07:255.87|2025-02-07:255.87,2024-12-15,none,"Use 3 installments of EUR 255.87, starting 7 December 2024. The projected balance stays above EUR 600."
 request_119,59015.03,not_affordable,not_recommended,none,2025-06-15,none,"The full INR 203,500 is not safe within the forecast window. At most INR 59,015.03 can be paid today while keeping INR 151,200 available."
 request_120,7714000,affordable_now,full_payment,2026-04-06:7714000,2026-04-06,none,"Pay IDR 7,714,000 today. The projected balance stays above IDR 20,050,300 for the next 90 days."
 request_121,633.6,affordable_now,full_payment,2024-03-03:633.60,2024-03-03,none,Pay USD 633.60 today. The projected balance stays above USD 800 for the next 90 days.
@@ -118,7 +118,7 @@ request_141,20825.7,not_affordable,not_recommended,none,,none,"The full INR 171,
 request_142,1263.6,affordable_now,full_payment,2024-12-05:1263.60,2024-12-05,none,"Pay USD 1,263.60 today. The projected balance stays above USD 1,700 for the next 90 days."
 request_143,2465.23,affordable_later,wait,2025-07-15:12584,2025-07-15,none,"Pay ZAR 12,584 in full on 15 July 2025. Paying earlier would take the balance below ZAR 11,300."
 request_144,233.34,affordable_now,full_payment,2026-07-04:233.34,2026-07-04,none,Pay USD 233.34 today. The projected balance stays above USD 600 for the next 90 days.
-request_145,28335.58,not_affordable,not_recommended,none,2024-05-15,none,"The full INR 217,400 is not safe within the forecast window. At most INR 28,335.58 can be paid today while keeping INR 155,400 available."
+request_145,28335.58,not_affordable,not_recommended,none,2024-04-15,none,"The full INR 217,400 is not safe within the forecast window. At most INR 28,335.58 can be paid today while keeping INR 155,400 available."
 request_146,16093.18,not_affordable,not_recommended,none,,none,"The full INR 449,400 is not safe within the forecast window. At most INR 16,093.18 can be paid today while keeping INR 108,600 available."
 request_147,478.22,affordable_with_plan,installments,2026-04-08:391.63|2026-05-08:391.63|2026-06-07:391.63,2026-05-15,none,"Use 3 installments of EUR 391.63, starting 8 April 2026. The projected balance stays above EUR 900."
 request_148,7120.38,not_affordable,not_recommended,none,2024-08-15,none,"The full ZAR 22,242 is not safe within the forecast window. At most ZAR 7,120.38 can be paid today while keeping ZAR 20,000 available."
@@ -136,7 +136,7 @@ request_159,5242.76,not_affordable,not_recommended,none,,none,"The full ZAR 13,3
 request_160,570.29,affordable_with_plan,installments,2024-06-13:432.05|2024-07-14:432.05|2024-08-14:432.05,2024-07-15,none,"Use 3 installments of EUR 432.05, starting 13 June 2024. The projected balance stays above EUR 1,200."
 request_161,6808760.93,affordable_later,wait,2026-01-15:21204000,2026-01-15,none,"Pay IDR 21,204,000 in full on 15 January 2026. Paying earlier would take the balance below IDR 23,010,400."
 request_162,1123678.77,not_affordable,not_recommended,none,,none,"The full IDR 83,923,000 is not safe within the forecast window. At most IDR 1,123,678.77 can be paid today while keeping IDR 24,161,100 available."
-request_163,8739824.67,not_affordable,not_recommended,none,2024-11-15,none,"The full IDR 19,304,000 is not safe within the forecast window. At most IDR 8,739,824.67 can be paid today while keeping IDR 26,728,700 available."
+request_163,8739824.67,affordable_with_plan,installments,2024-09-10:6692053.33|2024-10-11:6692053.33|2024-11-11:6692053.33,2024-09-15,none,"Use 3 installments of IDR 6,692,053.33, starting 10 September 2024. The projected balance stays above IDR 26,728,700."
 request_164,27018000,affordable_with_plan,installments,2025-02-11:9366240|2025-03-11:9366240|2025-04-08:9366240,2025-02-04,none,"Use 3 installments of IDR 9,366,240, starting 11 February 2025. The projected balance stays above IDR 29,550,500."
 request_165,65790.12,affordable_with_plan,full_payment,2026-04-06:80600,,stop:event_15135|reduce_to:event_15173:1875,"Pay INR 80,600 today after you stop streaming and reduce dining. This keeps the balance above INR 95,000 through the forecast."
 request_166,2907.6,affordable_with_plan,installments,2024-12-03:1007.97|2025-01-03:1007.97|2025-02-03:1007.97,2024-12-03,none,"Use 3 installments of USD 1,007.97, starting 3 December 2024. The projected balance stays above USD 1,700."

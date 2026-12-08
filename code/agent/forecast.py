@@ -105,6 +105,7 @@ class Forecast:
         self.streams = []
         self.flows = {}
         self.one_time = []
+        self.first_salary_date = None
         self._build()
 
     def amount_of(self, event):
@@ -288,6 +289,8 @@ class Forecast:
         while when <= self.end and guard < 240:
             guard += 1
             if when >= self.start:
+                if self.first_salary_date is None:
+                    self.first_salary_date = when
                 self.flows[when] = self.flows.get(when, 0.0) + amount
             if 28 <= gap <= 31 and day:
                 when = next_on_day(when, day)
@@ -297,8 +300,8 @@ class Forecast:
     def _add_one_time_income(self):
         for when, amount in self.adjustments.one_time_income:
             if when is None:
-                continue
-            if when <= self.start or when > self.end:
+                when = self.first_salary_date
+            if when is None or when <= self.start or when > self.end:
                 continue
             self.flows[when] = self.flows.get(when, 0.0) + amount
             self.one_time.append((when, amount))
